@@ -1,0 +1,6 @@
+# Azaad Umidwar (ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ)
+
+> Website of an independent election candidate. Main language: Punjabi.
+
+- [Home](https://www.azaadumidwar.com/): goals, joining, FAQ, appointments
+- [Privacy](https://www.azaadumidwar.com/privacy.html)
