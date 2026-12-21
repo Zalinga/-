@@ -2,5 +2,5 @@
 
 > Website of an independent election candidate. Main language: Punjabi.
 
-- [Home](https://www.azaadumidwar.com/): goals, joining, FAQ, appointments
-- [Privacy](https://www.azaadumidwar.com/privacy.html)
+- [Home](https://azaadumidwar.vercel.app/): goals, joining, FAQ, appointments
+- [Privacy](https://azaadumidwar.vercel.app/privacy.html)
