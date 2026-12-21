@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.azaadumidwar.com/sitemap.xml
+Sitemap: https://azaadumidwar.vercel.app/sitemap.xml
