@@ -43,16 +43,29 @@ footer{background:#14213d;color:#fff;padding:26px 0;text-align:center}
 #chat{position:fixed;right:16px;bottom:80px;width:min(360px,calc(100% - 32px));background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 20px 50px #0008;padding:14px;z-index:5}
 #log{height:min(280px,40vh);overflow:auto}#log p{background:var(--soft);padding:8px 10px;border-radius:8px;white-space:pre-wrap}#log p.me{background:var(--sun);color:#14213d}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.bar{position:sticky;top:0;z-index:4;background:var(--bg);box-shadow:0 3px 14px #0002}
+.bar nav{justify-content:space-between;gap:8px;padding-top:10px;padding-bottom:10px}
+.bar .brand{font-weight:800;font-size:1.25rem;line-height:1.3;margin-right:auto}.brand small{display:block;font-size:.8rem;font-weight:500}
+.links{display:flex;gap:8px;width:100%;overflow-x:auto;padding:2px 2px 6px}
+.links a,#lang{min-height:44px;padding:8px 16px;border:2px solid var(--blue);border-radius:999px;background:var(--bg);color:var(--ink);font-weight:600;white-space:nowrap}
+.links a:hover{background:var(--soft)}.links a.main{background:var(--sun);border-color:var(--sun);color:#14213d}
+section,header{scroll-margin-top:140px}
+.hero h2{margin:0;color:var(--sun)}.cta{display:flex;flex-wrap:wrap;gap:12px}.alt2{background:#fff}
+#join form,#book{background:var(--bg);padding:22px;border-radius:14px;box-shadow:0 10px 30px #0002;margin:auto}
+#join .w,#help .w{max-width:520px}input:not([type=checkbox]),textarea{min-height:48px;margin-top:4px}
+details{background:var(--soft);border-radius:10px;padding:12px 16px;margin-bottom:10px}summary{cursor:pointer;font-weight:700}
+:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+footer{padding-bottom:90px}footer a{color:#ffc21a}
 </style>
 </head>
-<body>
-<nav class="w"><b>ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ</b><select id="lang" class="notranslate" aria-label="Language"></select><a href="#about">ਸਾਡੇ ਬਾਰੇ</a><a href="#goals">ਸਾਡੇ ਟੀਚੇ</a><a href="#join">ਸਾਡੇ ਨਾਲ ਜੁੜੋ</a></nav>
+<body id="top">
+<div class="bar"><nav class="w" aria-label="Main"><a class="brand" href="#top">ਬਿਕਰਮਜੀਤ ਸਿੰਘ<small>ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ</small></a><select id="lang" class="notranslate" aria-label="Language"></select><div class="links"><a href="#about">ਸਾਡੇ ਬਾਰੇ</a><a href="#goals">ਸਾਡੇ ਟੀਚੇ</a><a href="#faq">ਸਵਾਲ</a><a href="#help">ਮੁਲਾਕਾਤ</a><a class="main" href="#join">ਸਾਡੇ ਨਾਲ ਜੁੜੋ</a></div></nav></div>
 
 <header class="hero"><div class="w">
   <div class="t">
     <h1>ਬਿਕਰਮਜੀਤ ਸਿੰਘ</h1><h2>ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ</h2>
     <p>ਤੁਹਾਡਾ ਆਪਣਾ ਉਮੀਦਵਾਰ। ਜਵਾਬਦੇਹੀ ਲੋਕਾਂ ਪ੍ਰਤੀ, ਕਿਸੇ ਪਾਰਟੀ ਪ੍ਰਤੀ ਨਹੀਂ।</p>
-    <a class="btn" href="#join">ਸਾਡੇ ਨਾਲ ਜੁੜੋ</a>
+    <p class="cta"><a class="btn" href="#join">ਸਾਡੇ ਨਾਲ ਜੁੜੋ</a><a class="btn alt2" href="#help">ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰੋ</a></p>
   </div>
   <div class="photo"><img src="photo.jpg" width="900" height="900" alt="Bikramjeet Singh, independent candidate"></div>
 </div></header>
@@ -86,7 +99,7 @@ footer{background:#14213d;color:#fff;padding:26px 0;text-align:center}
   </form>
 </div></section>
 
-<section id="faq"><div class="w"><h2>ਆਮ ਸਵਾਲ</h2><h3>ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ ਕੌਣ ਹੁੰਦਾ ਹੈ?</h3><p>ਜੋ ਕਿਸੇ ਸਿਆਸੀ ਪਾਰਟੀ ਦੀ ਟਿਕਟ ਤੋਂ ਬਿਨਾਂ ਚੋਣ ਲੜਦਾ ਹੈ।</p><h3>ਤੁਹਾਡੇ ਮੁੱਖ ਟੀਚੇ ਕੀ ਹਨ?</h3><p>ਸਿੱਖਿਆ, ਸਿਹਤ, ਰੁਜ਼ਗਾਰ, ਸਾਫ਼ ਪਾਣੀ, ਇਮਾਨਦਾਰ ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸੁਰੱਖਿਆ।</p><h3>ਮੈਂ ਕਿਵੇਂ ਜੁੜ ਸਕਦਾ ਹਾਂ?</h3><p>'ਸਾਡੇ ਨਾਲ ਜੁੜੋ' ਫਾਰਮ ਭਰ ਕੇ WhatsApp 'ਤੇ ਭੇਜੋ।</p><h3>ਮੁਲਾਕਾਤ ਕਿਵੇਂ ਬੁੱਕ ਕਰੀਏ?</h3><p>ਸਹਾਇਕ ਵਿੱਚ ਨਾਮ, ਤਾਰੀਖ ਅਤੇ ਕੰਮ ਭਰੋ। ਟੀਮ WhatsApp 'ਤੇ ਪੁਸ਼ਟੀ ਕਰੇਗੀ।</p></div></section>
+<section id="faq"><div class="w"><h2>ਆਮ ਸਵਾਲ</h2><details><summary>ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ ਕੌਣ ਹੁੰਦਾ ਹੈ?</summary><p>ਜੋ ਕਿਸੇ ਸਿਆਸੀ ਪਾਰਟੀ ਦੀ ਟਿਕਟ ਤੋਂ ਬਿਨਾਂ ਚੋਣ ਲੜਦਾ ਹੈ।</p></details><details><summary>ਤੁਹਾਡੇ ਮੁੱਖ ਟੀਚੇ ਕੀ ਹਨ?</summary><p>ਸਿੱਖਿਆ, ਸਿਹਤ, ਰੁਜ਼ਗਾਰ, ਸਾਫ਼ ਪਾਣੀ, ਇਮਾਨਦਾਰ ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸੁਰੱਖਿਆ।</p></details><details><summary>ਮੈਂ ਕਿਵੇਂ ਜੁੜ ਸਕਦਾ ਹਾਂ?</summary><p>'ਸਾਡੇ ਨਾਲ ਜੁੜੋ' ਫਾਰਮ ਭਰ ਕੇ WhatsApp 'ਤੇ ਭੇਜੋ।</p></details><details><summary>ਮੁਲਾਕਾਤ ਕਿਵੇਂ ਬੁੱਕ ਕਰੀਏ?</summary><p>ਸਹਾਇਕ ਵਿੱਚ ਨਾਮ, ਤਾਰੀਖ ਅਤੇ ਕੰਮ ਭਰੋ। ਟੀਮ WhatsApp 'ਤੇ ਪੁਸ਼ਟੀ ਕਰੇਗੀ।</p></details></div></section>
 <section id="help" class="alt"><div class="w"><h2>ਮੁਲਾਕਾਤ</h2>
 
 <h3>ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰੋ</h3><form id="book"><label>ਨਾਮ<input name="n" required></label><label>ਤਾਰੀਖ<input name="d" type="date" required></label><label>ਸਮਾਂ<input name="t" type="time" required></label><label>ਕੰਮ<input name="p" required></label><label><input type="checkbox" required style="width:auto"> ਮੈਂ 18 ਸਾਲ ਜਾਂ ਵੱਧ ਹਾਂ ਅਤੇ <a href="privacy.html">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਅਨੁਸਾਰ ਸਹਿਮਤੀ ਦਿੰਦਾ ਹਾਂ।</label><button class="btn">WhatsApp 'ਤੇ ਬੇਨਤੀ ਭੇਜੋ</button></form></div></section>
