@@ -4,7 +4,7 @@ var s=document.getElementById("lang");
 L.split(",").forEach(function(x){var p=x.split(":");s.add(new Option(p[1],p[0]))});
 s.value=new URLSearchParams(location.search).get("_x_tr_tl")||"pa";
 s.onchange=function(){
- var host="azaadumidwar.vercel.app",path=location.pathname,v=s.value;
+ var host="bikramjeetsinghdhillon.vercel.app",path=location.pathname,v=s.value;
  location.href=v=="pa"?"https://"+host+path:"https://"+host.replace(/\./g,"-")+".translate.goog"+path+"?_x_tr_sl=pa&_x_tr_tl="+v+"&_x_tr_hl="+v;
 };
 })();
