@@ -1,6 +1,11 @@
-# Azaad Umidwar (ਆਜ਼ਾਦ ਉਮੀਦਵਾਰ)
+# Bikramjeet Singh Dhillon (ਬਿਕਰਮਜੀਤ ਸਿੰਘ ਢਿੱਲੋਂ)
 
-> Website of an independent election candidate. Main language: Punjabi.
+> Official website of an independent election candidate from Tarn Taran, Punjab, India. Main language: Punjabi.
 
-- [Home](https://azaadumidwar.vercel.app/): goals, joining, FAQ, appointments
-- [Privacy](https://azaadumidwar.vercel.app/privacy.html)
+## Goals
+Good government schools; clinics and affordable medicines; youth jobs and skills; clean water, drainage and streets; public accounts of development funds; safety for women, children and elders.
+
+## Pages
+- [Home](https://bikramjeetsinghdhillon.vercel.app/): about, goals, FAQ
+- [Join and contact](https://bikramjeetsinghdhillon.vercel.app/#join): volunteer and appointment forms (sent through WhatsApp)
+- [Privacy](https://bikramjeetsinghdhillon.vercel.app/privacy.html)
